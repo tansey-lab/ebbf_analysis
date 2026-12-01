@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ebbf-analysis"
+version = "1.0.0"
+description = "The EBB&Flow paper pipeline: models, inference, analyses, figures and the data deposit"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Christopher Tosh", email = "christopher.j.tosh@gmail.com" }]
+dependencies = [
+    "numpy",
+    "pandas",
+    "polars>=1.0",
+    "pyarrow",
+    "scipy",
+    "anndata",
+    "scanpy",
+    "geopandas",
+    "shapely>=2.0",
+    "scikit-learn",
+    "matplotlib",
+    "pyyaml",
+    "omegaconf",
+    "pypdf",
+    "openpyxl",           # source-data workbooks
+    "scikit-image",
+    "tqdm",
+    "scref @ git+https://github.com/tansey-lab/scref",
+]
+
+[project.optional-dependencies]
+# Image-backed analyses: vessel wall (aSMA channel), qualitative renderers, H&E crops.
+images = ["pyvips", "tifffile", "zarr"]
+# Training and inference (stages 1-2) and the nuclear-ablation analysis run ebbf.
+gpu = ["ebbf @ git+https://github.com/tansey-lab/ebbf@215d7659fd0d9f8b7f5bf158bd4c67206866264b",
+       "torch"]
+# Rebuilding the public inputs from the original downloads (stage 0).
+prepare = ["rasterio", "pyvips", "cellconsensus @ git+https://github.com/tansey-lab/cellconsensus"]
+dev = ["pytest>=7.0", "pyvips", "tifffile"]   # tests exercise the image-backed analyses
+
+[project.scripts]
+ebbf-analysis = "ebbf_analysis.cli:main"
+
+[tool.setuptools.package-data]
+"ebbf_analysis.references" = ["maps/*.json"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

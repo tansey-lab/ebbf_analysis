@@ -1,0 +1,15 @@
+# Copy and edit. Inputs below are only read.
+data_root: ~/ebbf_data/preprocessed        # deposited sample bundles
+results_root: ~/ebbf_data/results          # method outputs (yours or deposited)
+raw_root: ~/ebbf_data/raw                  # morphology / H&E images
+reference_root: ~/ebbf_data/references     # scRNAseq atlases
+vessel_curation_dir: ~/ebbf_data/vessel_curation
+
+# Everything ebbf_analysis writes (adapted adatas, caches) goes under
+# output_root, which defaults to <the ebbf_analysis checkout>/outputs.
+# output_root: ~/ebbf_data/ebbf_analysis_outputs
+
+# Optional: EBB&Flow runs outside results_root.
+# ebbf_outputs:
+#   P17_LUAD:
+#     v7: {h5ad: /path/to/ef.h5ad, parquet: /path/to/ef.parquet}

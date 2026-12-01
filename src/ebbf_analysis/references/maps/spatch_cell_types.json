@@ -1,0 +1,23 @@
+{
+  "CD4T": "Lymphoid",
+  "CD8T": "Lymphoid",
+  "Tprolif": "Lymphoid",
+  "B": "Lymphoid",
+  "Plasma": "Lymphoid",
+  "Endothelial": "Endothelial",
+  "Epithelial": "Epithelial",
+  "Fibroblast": "Fibroblast",
+  "Macrophage": "Myeloid",
+  "Mast": "Myeloid",
+  "Monocyte": "Myeloid",
+  "Neutrophil": "Myeloid",
+  "DC": "Myeloid",
+  "cDC1": "Myeloid",
+  "cDC2": "Myeloid",
+  "mregDC": "Myeloid",
+  "pDC": "Myeloid",
+  "SMC": "Smooth muscle",
+  "Hepatocyte": "Hepatocyte",
+  "Kupffer": "Myeloid",
+  "NK": "Lymphoid"
+}

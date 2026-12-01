@@ -1,0 +1,23 @@
+{
+  "B": "B",
+  "Plasma": "Plasma",
+  "CD4T": "CD4T",
+  "CD8T": "CD8T",
+  "Tprolif": "Tprolif",
+  "NK": "NK",
+  "Monocyte": "Monocyte",
+  "Macrophage": "Macrophage",
+  "Kupffer": "Macrophage",
+  "Neutrophil": "Neutrophil",
+  "Mast": "Mast",
+  "DC": "DC",
+  "cDC1": "DC",
+  "cDC2": "DC",
+  "mregDC": "DC",
+  "pDC": "DC",
+  "Endothelial": "Endothelial",
+  "Fibroblast": "Fibroblast",
+  "SMC": "SMC",
+  "Epithelial": "Tumor",
+  "Hepatocyte": "Tumor"
+}
